@@ -1,0 +1,123 @@
+*
+{
+    padding: 0;
+    margin: 0;
+    box-sizing: border-box;
+    font-family:'popins',sans-serif;
+}
+.container
+{
+    width: 100%;
+    min-height: 100vh;
+    padding: 10px;
+    background: linear-gradient(135deg,#153677, #4e085f);
+}
+.todo
+{ 
+    margin: 100px auto 20px;
+    background-color: #fff;
+    width: 100%;
+    max-width: 450px;
+    padding: 40px 30px  70px;
+    border-radius: 10px;
+    
+}
+.todo h2 img{  
+    width: 35px;
+    margin-left: 10px;
+}
+.todo h2{
+    text-align: left;
+    color:#002765;
+    text-transform: capitalize;
+    font-size: 27px;
+    display: flex;
+    align-items: center;
+    margin-bottom: 20px;  
+}
+#addt
+{
+padding: 10px 15px;
+border: 0;
+outline: 0;
+background-color: transparent;
+
+}
+.row
+{
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    border-radius: 30px;
+    padding-left: 10px;
+    background-color: #e4e3e3;
+    margin-bottom: 20px;
+    
+}
+.btn
+{
+    padding: 13px 25px;
+    font-size: 15px;
+    border: 0;
+    outline: 0;
+    background-color: rgb(252, 216, 11);          /*  #ff5945 */
+    border-radius: 30px;
+    cursor: pointer;
+}
+.tasks
+{
+    margin-top: 1.6rem;
+
+}
+ul.tasks li
+{
+margin: 11px 7px;
+
+list-style: none;
+user-select: none;
+padding: 12px 8px 12px 50px;
+font-size: 16px;
+position: relative;
+}
+ul.tasks li::before
+{
+position: absolute;
+content: '';
+width: 28px;
+height: 28px;
+border-radius: 50%;
+background: url(imgs/unchecked.png) center no-repeat;
+background-size: 20px;
+left: 11px;
+top:7px;
+}
+ul li.checked
+{
+color: #555;
+text-decoration: line-through;
+}
+ul li.checked::before
+{
+    background: url(imgs/check.png) center no-repeat;
+    background-size: 20px;
+    
+}
+ul li span{
+position: absolute;
+right: 0;
+top:9px;
+font-size: 20px;
+color:#555;
+width: 30px;
+height: 30px;
+line-height: 17px;
+text-align: center;
+display: flex;
+justify-content: center;
+align-items: center;
+}
+ul li span:hover{
+    background-color: #edeef0;
+    border-radius: 50%;
+    
+}
